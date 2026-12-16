@@ -42,65 +42,18 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 ## SaaS/Hosted Platforms
 
-
-
-- **[Databricks Lakehouse Platform](https://databricks.com)**  
-
-  Unified cloud lakehouse platform combining Apache Spark, Delta Lake, Unity Catalog governance, Databricks SQL, Mosaic AI, and Lakehouse Apps on open cloud object storage.
-
-
-
-- **[Snowflake AI Data Cloud](https://snowflake.com)**  
-
-  Multi-cloud elastic data warehouse and lakehouse platform featuring separated storage and compute, native Apache Iceberg tables, Snowpark, Cortex AI, and zero-copy Data Sharing.
-
-
-
-- **[Microsoft Fabric](https://microsoft.com)**  
-
-  All-in-one SaaS analytics and lakehouse platform built around OneLake (open Parquet/Delta), Synapse Data Engineering, Real-Time Intelligence, Power BI, and Copilot.
-
-
-
-- **[Google BigQuery (BigLake)](https://google.com)**  
-
-  Serverless, petabyte-scale data warehouse and lakehouse engine uniting BigLake Apache Iceberg tables, BigQuery ML, Vertex AI, and multi-cloud Omni querying.
-
-
-
-- **[Dremio Cloud](https://dremio.com)**  
-
-  Self-service Apache Iceberg lakehouse platform featuring Apache Arrow acceleration, automated Reflections query caching, Git-like Nessie catalog management, and semantic views.
-
-
-
-- **[Starburst Galaxy](https://starburst.io)**  
-
-  Fully managed distributed SQL and Iceberg lakehouse platform powered by Trino enabling federated queries and cross-cloud analytics without data movement.
-
-
-
-- **[Amazon Redshift](https://amazon.com)**  
-
-  Cloud data warehouse and lakehouse analytics service integrating directly with Amazon S3 open table formats (Redshift Spectrum), zero-ETL database syncs, and SageMaker AI.
-
-
-
-- **[Cloudera Data Platform (CDP)](https://cloudera.com)**  
-
-  Hybrid and multi-cloud enterprise data lakehouse platform integrating Apache Iceberg, Spark, Hive, Impala, NiFi, and Ranger security across on-premises and cloud infrastructure.
-
-
-
-- **[Teradata VantageCloud](https://teradata.com)**  
-
-  Enterprise hybrid and multi-cloud analytics and lakehouse platform uniting high-concurrency SQL, ClearScape Analytics AI/ML, and open object-store integration.
-
-
-
-- **[MotherDuck](https://motherduck.com)**  
-
-  Serverless cloud data warehouse and lakehouse built around open-source DuckDB enabling hybrid local-and-cloud SQL execution, instant Parquet/Iceberg querying, and easy sharing.
+| Platform | Description | Starting Price | Free Tier / Trial Limits |
+| :--- | :--- | :--- | :--- |
+| **[Databricks Lakehouse Platform](https://databricks.com)** | Unified cloud lakehouse platform combining Apache Spark, Delta Lake, Unity Catalog governance, Databricks SQL, Mosaic AI, and Lakehouse Apps on open cloud object storage. | $0.07/DBU (AI Functions/Model Serving); $0.15/DBU (Jobs/Data Engineering); $0.22/DBU (SQL Classic) | 28-day (4-week) free trial with up to $400 in usage credits; also offers a forever-free Free Edition (1 serverless workspace with usage caps) |
+| **[Snowflake AI Data Cloud](https://snowflake.com)** | Multi-cloud elastic data warehouse and lakehouse platform featuring separated storage and compute, native Apache Iceberg tables, Snowpark, Cortex AI, and zero-copy Data Sharing. | $2.00/credit (Standard Edition, on-demand US regions) | 30-day free trial with $400 in free usage credits |
+| **[Microsoft Fabric](https://microsoft.com)** | All-in-one SaaS analytics and lakehouse platform built around OneLake (open Parquet/Delta), Synapse Data Engineering, Real-Time Intelligence, Power BI, and Copilot. | $0.36/hour ($0.18/CU-hour for F2 capacity, ~$262.80/month continuous) | 60-day free trial (provisioned with F4 or F64 capacity) |
+| **[Google BigQuery (BigLake)](https://google.com)** | Serverless, petabyte-scale data warehouse and lakehouse engine uniting BigLake Apache Iceberg tables, BigQuery ML, Vertex AI, and multi-cloud Omni querying. | $6.25/TiB queried (On-Demand US regions) | Forever-free monthly tier: 1 TiB of query processing/month and 10 GiB of active logical storage/month |
+| **[Dremio Cloud](https://dremio.com)** | Self-service Apache Iceberg lakehouse platform featuring Apache Arrow acceleration, automated Reflections query caching, Git-like Nessie catalog management, and semantic views. | $0.20/DCU ($6.40/hour for XS 32-DCU engine) | Forever-free Cloud Standard tier: capped at Small (S) engines, 200 tables, 1,000 views, and 10 users |
+| **[Starburst Galaxy](https://starburst.io)** | Fully managed distributed SQL and Iceberg lakehouse platform powered by Trino enabling federated queries and cross-cloud analytics without data movement. | $0.50/credit (Pro tier) | 30-day Enterprise free trial with $500 in compute credits; downgrades to forever-free tier (max 3 active free clusters) |
+| **[Amazon Redshift](https://amazon.com)** | Cloud data warehouse and lakehouse analytics service integrating directly with Amazon S3 open table formats (Redshift Spectrum), zero-ETL database syncs, and SageMaker AI. | $0.375/RPU-hour ($1.50/hour minimum for 4 RPUs Serverless) | 90-day free trial with $300 in Serverless usage credits for new accounts |
+| **[Cloudera Data Platform (CDP)](https://cloudera.com)** | Hybrid and multi-cloud enterprise data lakehouse platform integrating Apache Iceberg, Spark, Hive, Impala, NiFi, and Ranger security across on-premises and cloud infrastructure. | $0.07/CCU-hour (Public Cloud Data Engineering base rate) | 60-day free trial for CDP Private Cloud Base; 5-day to 60-day guided Test Drives for select Public Cloud services |
+| **[Teradata VantageCloud](https://teradata.com)** | Enterprise hybrid and multi-cloud analytics and lakehouse platform uniting high-concurrency SQL, ClearScape Analytics AI/ML, and open object-store integration. | $4.80/hour (public cloud rate card); $23/TB-month storage | 30-day web-based Vantage Trial sandbox preloaded with sample datasets (no credit card required) |
+| **[MotherDuck](https://motherduck.com)** | Serverless cloud data warehouse and lakehouse built around open-source DuckDB enabling hybrid local-and-cloud SQL execution, instant Parquet/Iceberg querying, and easy sharing. | $250/month (Business Plan + usage; Pulse compute ~$0.60/hour) | Forever-free Lite Plan: 10 CU-hours/month (Pulse), 10 GB storage/month, 3 internal users, 2 service accounts |
 
 
 
